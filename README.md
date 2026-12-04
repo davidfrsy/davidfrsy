@@ -21,7 +21,7 @@ I enjoy learning by doing — whether it's tweaking code, designing interfaces, 
 
 ### 🚀 Featured Projects
 
-- 🌐 [**Personal Website**](https://(https://cv-davidfrsy.netlify.app/) — My digital space  
+- 🌐 [**Personal Website**](https://cv-davidfrsy.netlify.app/) — My digital space  
 - 🔗 [**Short Links**](https://s.id/davidfrsy) — My quick links page  
 
 ---
