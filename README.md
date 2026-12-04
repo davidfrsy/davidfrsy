@@ -1,6 +1,6 @@
 # 👋 Hi, I'm David Firmansyah
 
-### 💡 Learner • Laravel Developer • Curious Mind
+### 💡 Laravel Developer • Curious Mind
 
 I'm **David**, a web developer who loves building things that feel alive on the web.  
 Right now, I'm diving deep into **Laravel** and experimenting with **React** whenever I want to play with UI ideas.  
@@ -21,8 +21,7 @@ I enjoy learning by doing — whether it's tweaking code, designing interfaces, 
 
 ### 🚀 Featured Projects
 
-- 🎬 [**Movienion**](https://movienion.vercel.app) — Movie listing & exploration web app  
-- 🌐 [**Personal Website**](https://davidfr.my.id) — My digital space  
+- 🌐 [**Personal Website**](https://(https://cv-davidfrsy.netlify.app/) — My digital space  
 - 🔗 [**Short Links**](https://s.id/davidfrsy) — My quick links page  
 
 ---
